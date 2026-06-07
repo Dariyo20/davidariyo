@@ -1,0 +1,11 @@
+﻿   ▲ Next.js 15.5.19
+   - Local:        http://localhost:3001
+   - Network:      http://172.20.10.2:3001
+
+ ✓ Starting...
+ ✓ Ready in 65.8s
+ ○ Compiling / ...
+ ✓ Compiled / in 25.4s (652 modules)
+ GET / 200 in 37129ms
+ GET / 200 in 1040ms
+[?25h
