@@ -49,6 +49,7 @@ export const projects: Project[] = [
       "Upstash Redis",
       "Render",
     ],
+    link: { label: "Live site", href: "https://dailymanna.app" },
   },
   {
     slug: "prisms",
@@ -94,6 +95,7 @@ export const projects: Project[] = [
       "BullMQ",
       "WhatsApp Cloud API",
     ],
+    link: { label: "Live site", href: "https://schoologa.tech" },
   },
 ];
 
