@@ -12,5 +12,7 @@ export const site = {
   email: "davidariyo109@gmail.com",
   linkedin: "https://linkedin.com/in/david-ariyo-123da",
   github: "https://github.com/Dariyo20",
+  twitter: "https://x.com/davidariyo_",
+  hashnode: "https://hashnode.com/@davidariyo",
   location: "Lagos, Nigeria",
 } as const;
